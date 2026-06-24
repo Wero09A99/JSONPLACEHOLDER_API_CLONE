@@ -4,6 +4,8 @@ import SwaggerUI from 'swagger-ui-react';
 import 'swagger-ui-react/swagger-ui.css';
 
 const Home: NextPage = () => {
+  const apiUrl = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3000';
+
   return (
     <>
       <Head>
@@ -12,7 +14,7 @@ const Home: NextPage = () => {
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="icon" href="/favicon.ico" />
       </Head>
-      <SwaggerUI url="/openapi.json" />
+      <SwaggerUI url={`${apiUrl}/docs-json`} />
     </>
   );
 };

@@ -9,8 +9,7 @@
     "start:prod": "node dist/main",
     "test": "jest",
     "test:e2e": "jest --config ./test/jest-e2e.json",
-    "generate:docs": "ts-node scripts/generate-openapi.ts",
-    "build:docs": "npm run generate:docs && cd docs && npm run build"
+    "dev": "concurrently -n api,docs -c blue,green \"npm run start:dev\" \"cd docs && npm run dev\""
   },
   "dependencies": {
     "@nestjs/common": "^11.0.0",
@@ -28,6 +27,7 @@
     "@types/jest": "^30.0.0",
     "@types/node": "^26.0.0",
     "@types/supertest": "^6.0.0",
+    "concurrently": "^10.0.3",
     "jest": "^30.0.0",
     "supertest": "^7.0.0",
     "ts-jest": "^29.0.0",
