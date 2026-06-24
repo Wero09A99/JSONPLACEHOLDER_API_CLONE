@@ -8,7 +8,9 @@
     "start:dev": "nest start --watch",
     "start:prod": "node dist/main",
     "test": "jest",
-    "test:e2e": "jest --config ./test/jest-e2e.json"
+    "test:e2e": "jest --config ./test/jest-e2e.json",
+    "generate:docs": "ts-node scripts/generate-openapi.ts",
+    "build:docs": "npm run generate:docs && cd docs && npm run build"
   },
   "dependencies": {
     "@nestjs/common": "^11.0.0",
