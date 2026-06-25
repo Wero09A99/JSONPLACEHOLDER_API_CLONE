@@ -8,6 +8,7 @@
     "start": "next start -p 3001"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "jsonplaceholder-clone": "file:..",
     "next": "^15.0.0",
     "react": "^19.0.0",
